@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+data/state.json
+.env
+.env.*
+!.env.example
+*.log
+tests
+docs
+README.md
