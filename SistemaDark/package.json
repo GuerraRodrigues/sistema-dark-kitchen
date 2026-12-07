@@ -1,0 +1,1 @@
+{"description":"Base original de sistema para dark kitchen com marcas virtuais, pedidos, estoque e expedição.","engines":{"node":">=20"},"name":"painel-dark-kitchen","private":true,"scripts":{"start":"node server.mjs","test":"node --test"},"type":"module","version":"0.1.0"}
