@@ -4,11 +4,15 @@ WORKDIR /app
 ENV NODE_ENV=production
 ENV PORT=3333
 
-COPY package.json ./
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev && npm cache clean --force
+
 COPY server.mjs ./
 COPY src ./src
+COPY migrations ./migrations
+COPY scripts ./scripts
 
-RUN mkdir -p /app/data && chown -R node:node /app
+RUN chown -R node:node /app
 USER node
 
 EXPOSE 3333

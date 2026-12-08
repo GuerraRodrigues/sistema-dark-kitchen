@@ -9,3 +9,5 @@ data/state.json
 tests
 docs
 README.md
+docker-compose.yml
+coverage

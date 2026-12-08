@@ -4,3 +4,4 @@ data/state.json
 .env.*
 !.env.example
 *.log
+coverage/

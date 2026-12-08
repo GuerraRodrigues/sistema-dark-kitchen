@@ -1,1 +1,19 @@
-{"description":"Base original de sistema para dark kitchen com marcas virtuais, pedidos, estoque e expedição.","engines":{"node":">=20"},"name":"painel-dark-kitchen","private":true,"scripts":{"start":"node server.mjs","test":"node --test"},"type":"module","version":"0.1.0"}
+{
+  "description": "Backend original de dark kitchen com PostgreSQL, login, marcas virtuais, pedidos, estoque e expedição.",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "painel-dark-kitchen",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "migrate": "node scripts/migrate.mjs",
+    "seed": "node scripts/seed.mjs"
+  },
+  "type": "module",
+  "version": "0.2.0",
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
